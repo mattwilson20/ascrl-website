@@ -2065,6 +2065,44 @@
         },
         "team": "Independent"
       },
+      "Truck": {
+        "career_stats": {
+          "avg": 13.5,
+          "penalty_total": 0,
+          "points": 47,
+          "poles": 0,
+          "starts": 2,
+          "top10": 0,
+          "top5": 0,
+          "wins": 0
+        },
+        "current_stats": {
+          "avg": 13.5,
+          "penalty_total": 0,
+          "points": 47,
+          "poles": 0,
+          "starts": 2,
+          "top10": 0,
+          "top5": 0,
+          "wins": 0
+        },
+        "history": [],
+        "manufacturer": "N/A",
+        "number": "7",
+        "season_stats": {
+          "2026": {
+            "avg": 13.5,
+            "penalty_total": 0,
+            "points": 47,
+            "poles": 0,
+            "starts": 2,
+            "top10": 0,
+            "top5": 0,
+            "wins": 0
+          }
+        },
+        "team": "Independent"
+      },
       "Xfinity": {
         "career_stats": {
           "avg": 16.5,
