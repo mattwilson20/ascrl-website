@@ -2,12 +2,12 @@
   "files": {
     "ASCRL_Results_2026.json": "16f000cc70c9b855b1af634ed61fe9f7cec6ad105216dfe92b0a247372e98a84",
     "bot-seasons.json": "18def9c79dbf47cbdceafd89bfc6c6d5455c3c375cfbc331572f3ec3baa9ed00",
-    "drivers.json": "fc26ca1d9853c5691d84b373846102c8acc4a3985d162faea4f8a61775db04dc",
+    "drivers.json": "c1111a73205a81c797e4170a91448ae05d7c7a4dc86f086388873bbac942248b",
     "power-rankings.json": "93351041067a0a340d5eab30acb3f23b051f5abeec7a044327242057c05c473f",
     "preseason.json": "071918f482ccc61243b9f54a018550b90e3811a8557ca050e7379a647f5288ac"
   },
   "schema_version": 1,
   "source": "ASCRL Discord bot",
-  "source_hash": "b60f5267b6c25c98bebeacb0844c52a8721405adcd3b9c0bf75239e3b0a31335",
-  "updated_at": "2026-12-16T03:54:44.859434+00:00"
+  "source_hash": "8a9db97e588abe51139d55a9367bb9bce2df094f0af8011867167b912f465df5",
+  "updated_at": "2026-12-18T03:00:04.233744+00:00"
 }
