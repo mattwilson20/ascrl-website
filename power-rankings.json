@@ -127,7 +127,7 @@
       {
         "avg_finish": 7.0,
         "driver_id": "1343100447703040000",
-        "name": "A54BUICKBANDIT",
+        "name": "A54TacoBell",
         "points": 101,
         "rank": 12,
         "score": 49.7,
@@ -248,7 +248,7 @@
       {
         "avg_finish": 12.5,
         "driver_id": "1324218531788754998",
-        "name": "ThirstTrapTowel",
+        "name": "ThirstTrapToby",
         "points": 64,
         "rank": 23,
         "score": 35.7,
@@ -446,29 +446,7 @@
       {
         "avg_finish": null,
         "driver_id": "1110268909745090560",
-        "name": "Dalton \"Barbasol\" Gregson #28",
-        "points": 0,
-        "rank": null,
-        "score": 0,
-        "starts": 0,
-        "top5": 0,
-        "wins": 0
-      },
-      {
-        "avg_finish": null,
-        "driver_id": "1007125182093209642",
-        "name": "Driver 1007125182093209642",
-        "points": 0,
-        "rank": null,
-        "score": 0,
-        "starts": 0,
-        "top5": 0,
-        "wins": 0
-      },
-      {
-        "avg_finish": null,
-        "driver_id": "1486068303334998136",
-        "name": "Driver 1486068303334998136",
+        "name": "DaltonGregson",
         "points": 0,
         "rank": null,
         "score": 0,
@@ -522,8 +500,8 @@
       },
       {
         "avg_finish": null,
-        "driver_id": "397556513482473503",
-        "name": "Kevdinho7",
+        "driver_id": "1420985004535840789",
+        "name": "Josue",
         "points": 0,
         "rank": null,
         "score": 0,
@@ -533,8 +511,8 @@
       },
       {
         "avg_finish": null,
-        "driver_id": "1420985004535840789",
-        "name": "lolmpgs",
+        "driver_id": "397556513482473503",
+        "name": "Kevdinho7",
         "points": 0,
         "rank": null,
         "score": 0,
@@ -621,8 +599,30 @@
       },
       {
         "avg_finish": null,
+        "driver_id": "1007125182093209642",
+        "name": "StopJmo",
+        "points": 0,
+        "rank": null,
+        "score": 0,
+        "starts": 0,
+        "top5": 0,
+        "wins": 0
+      },
+      {
+        "avg_finish": null,
         "driver_id": "892923551173185557",
         "name": "TampaxxMaxx",
+        "points": 0,
+        "rank": null,
+        "score": 0,
+        "starts": 0,
+        "top5": 0,
+        "wins": 0
+      },
+      {
+        "avg_finish": null,
+        "driver_id": "1486068303334998136",
+        "name": "the_firemans_wife199",
         "points": 0,
         "rank": null,
         "score": 0,
