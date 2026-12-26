@@ -268,7 +268,7 @@ footer {
 }
 
 .social-icon:hover { transform: translateY(-3px); }
-.social-icon.facebook:hover { color: #1877F2; }
+.social-icon.facebook:hover { color: #b82025; }
 .social-icon.x-twitter:hover { color: #fff; text-shadow: 0 0 10px rgba(255,255,255,0.5); }
 
 .social-icon.email:hover { 

@@ -1,0 +1,215 @@
+/* ASCRL racing red. Load after the page styles so every section shares this palette. */
+:root {
+  --brand-red: #b82025;
+  --brand-red-hover: #d52d35;
+  --brand-red-light: #f2a5a8;
+  --brand-gold: #e5c47c;
+  --surface: #111114;
+  --surface-raised: #1c1b1f;
+  --surface-alt: #252328;
+  --surface-border: #4d4247;
+  --ink: #f5f1ed;
+  --ink-muted: #c3b9ba;
+  --h-navy: var(--surface);
+  --h-panel: var(--surface-raised);
+  --h-panel-2: var(--surface-alt);
+  --h-stroke: var(--surface-border);
+  --h-ice: var(--ink);
+  --h-muted: var(--ink-muted);
+  --h-blue: var(--brand-red);
+  --h-blue-light: var(--brand-red-light);
+  --h-red: var(--brand-red);
+  --navy: var(--surface);
+  --navy2: #17161a;
+  --panel: var(--surface-raised);
+  --panel2: var(--surface-alt);
+  --ice: var(--ink);
+  --chrome: #d4ccca;
+  --muted: var(--ink-muted);
+  --stroke: var(--surface-border);
+  --blue: var(--brand-red);
+  --blue2: var(--brand-red-light);
+  --red: var(--brand-red);
+}
+
+body.heritage-page {
+  --primary: var(--brand-red);
+  --primary-glow: #b8202533;
+  --accent: var(--brand-red-light);
+  --dirt-red: var(--brand-red);
+  --dirt-gold: var(--brand-red-light);
+  --f1-cyan: var(--brand-red-light);
+  color: var(--ink);
+  background: var(--surface);
+}
+body.heritage-page.page-iracing {
+  --bg-2: #17161a;
+  --panel: var(--surface-raised);
+  --panel-solid: var(--surface-raised);
+  --panel-2: var(--surface-alt);
+  --border-strong: var(--surface-border);
+  --red: var(--brand-red);
+  --blue: var(--brand-red-light);
+}
+.heritage-page,
+.heritage-page * { scrollbar-color: #786369 var(--surface); }
+.heritage-page ::selection { color: #fff; background: #86202b; }
+
+.h-sitebar { background: linear-gradient(100deg, #80191f, var(--brand-red) 55%, #66161b); color: #fff; }
+.h-header { background: #131215; }
+.h-primary a:hover,
+.h-primary a[aria-current="page"] { border-color: #e14b51; }
+.h-menu-toggle { background: #252126; border-color: #78666c; }
+.h-menu-toggle:hover,
+.h-menu-toggle[aria-expanded="true"] { background: #43232b; border-color: #e16b73; }
+.h-megamenu { background: #1c1a1f; border-top-color: var(--brand-red); border-bottom-color: #78666c; }
+.h-menu-group h2,
+.h-menu-group a span,
+.h-menu-discord { color: var(--brand-red-light) !important; }
+.h-menu-group a:hover,
+.h-menu-group a[aria-current="page"] { background: #44232a !important; }
+.h-join,
+.heritage-home .btn-primary,
+.heritage-page.page-news .btn-primary,
+.heritage-page.page-iracing .btn.primary,
+.page-rules .league-join {
+  background: var(--brand-red);
+  border-color: #d34b53;
+  color: #fff;
+  box-shadow: 0 6px 20px #0003;
+}
+.h-join:hover,
+.heritage-home .btn-primary:hover,
+.heritage-page.page-news .btn-primary:hover,
+.heritage-page.page-iracing .btn.primary:hover,
+.page-rules .league-join:hover { background: var(--brand-red-hover); color: #fff; filter: none; }
+.page-rules .league-join.secondary,
+.now-button-outline { background: #242126; border-color: #79666d; color: var(--ink); }
+.now-button-outline:hover { background: #3b242b; border-color: var(--brand-red-light); }
+.heritage-page :is(a, button, select, input, summary, [tabindex]):focus-visible,
+.preseason-page .score-scroll:focus-visible,
+.page-rules .league-overview a:focus-visible {
+  outline: 3px solid var(--brand-red-light);
+  outline-offset: 4px;
+}
+.h-page-hero { background: radial-gradient(ellipse at 85% 20%, #47242c, #211b20 40%, var(--surface) 80%); }
+.h-page-hero h1 { background: linear-gradient(175deg, #fff, #eee6e2 60%, #c6b7b9); background-clip: text; }
+.h-hero-stripe { background: linear-gradient(90deg, var(--brand-red) 0 65%, #eee6e2 65% 85%, #665057 85%); }
+.h-footer { background: #101013 !important; }
+
+.now-hero {
+  background: radial-gradient(ellipse at 80% 15%, #4c2028, transparent 64%), #141216;
+  border-bottom-color: var(--brand-red);
+}
+.now-intro h1 span { color: #e44d54; }
+.now-kicker { color: #edafb3; }
+.now-copy { color: #d0c7c7; }
+.now-next { background: #1c191e; border-color: #70525b; }
+.now-next-copy { border-top-color: var(--brand-red); }
+.now-next .season-link { color: #f5b7bb; }
+.now-status { background: #eee8e2; color: #292125; }
+.now-status strong { color: #9c1d25; }
+.now-status-grid > div { border-color: #cfc3c3; }
+.now-steps > a,
+.now-event,
+.now-chapter,
+.history-card { background: #1c1b1f; border-color: var(--surface-border); }
+.now-steps > a:hover,
+.now-event:hover { background: #302026; border-color: #a84c59; }
+.now-event:first-child,
+.now-chapter.active { border-top-color: var(--brand-red); }
+.now-steps :is(span, b),
+.now-chapter > span,
+.now-chapter b,
+.now-event time { color: var(--brand-red-light); }
+.now-steps b,
+.now-chapter b { text-underline-offset: 4px; }
+.now-table-title { background: #302128; }
+.heritage-home .sec-head .blue,
+.heritage-home .closing .blue { color: #e96b71; }
+.heritage-home .race-news { background: #f3eeea; color: #271f24; }
+.heritage-home .race-news .sec-head h2 { color: #271f24; }
+.heritage-home .race-news .sec-head :is(.blue, .red),
+.heritage-home .race-news .link-more,
+.heritage-home .race-news .now-winner-link,
+.heritage-home .race-news .season-link { color: #a31c25; }
+.heritage-home .race-news :is(.label, .sec-head p) { color: #62545a; }
+.heritage-home .race-news .race-card { border-color: #d6c9c9; }
+.closing { background: radial-gradient(ellipse at 72% 25%, #4d2028, #20181e 46%, #111114 85%); }
+
+.heritage-page:not(.heritage-home) :is(.controls, .controls-bar),
+.heritage-page.page-teams .standings-controls { background: #1d1b20; border-color: var(--surface-border); }
+.heritage-page:not(.heritage-home) .series-btn,
+.heritage-page.page-woo .filter-btn { background: #28242a; border-color: #78646b; color: #e4d8dc; }
+.heritage-page:not(.heritage-home) .series-btn.active,
+.heritage-page.page-woo .filter-btn.active {
+  background: var(--brand-red) !important;
+  border-color: #e1747b !important;
+  color: #fff !important;
+  box-shadow: inset 0 -3px #f1abb0;
+}
+.heritage-page :is(.leader-tabs, .ranking-tabs, .p-tabs) { background: #211e23; }
+.heritage-page :is(.leader-tabs, .ranking-tabs) button[aria-selected="true"],
+.heritage-page.page-drivers .p-tab-btn.active,
+.heritage-page.page-iracing .tab-btn.active {
+  background: #54212b;
+  border-color: #e5717c;
+  color: #fff;
+}
+.heritage-page:not(.heritage-home) thead th { background: #30242b; color: #f0c6cd; border-color: #564049; }
+.heritage-page:not(.heritage-home) tbody tr { background: #1a181d; }
+.heritage-page:not(.heritage-home) tbody tr:nth-child(even) { background: #221e24; }
+.heritage-page:not(.heritage-home) tbody tr:hover { background: #33232c; }
+.heritage-page:not(.heritage-home) tbody td { border-color: #42373f; }
+.heritage-page:not(.heritage-home) :is(select, input[type="search"]),
+.heritage-page.page-iracing .search input { border-color: #8e767e; background: #18161c; }
+.heritage-page.page-rules .rule-header { background: linear-gradient(110deg, #39232b, #242026); }
+.heritage-page.page-rules .rule-content { background: #1a181d; }
+.heritage-page.page-rules .rule-content h3 { color: var(--brand-red-light); }
+.page-rules .league-overview { border-top-color: var(--brand-red); background: radial-gradient(ellipse at top right, #752b3233, transparent 65%), #211c22; }
+.page-rules .league-time.green-flag { border-left-color: #79b992; }
+.heritage-page.page-f1 .t-loc { color: var(--ink-muted); }
+.heritage-page.page-collection .slot > span { color: #65565c !important; }
+.heritage-page.page-drivers :is(.p-team, .st-year),
+.heritage-page.page-schedule :is(.subtitle, .race-times i) { color: var(--brand-red-light); }
+.heritage-page.page-news :is(.stat-label, #reader-loading) { color: var(--brand-red-light) !important; }
+.heritage-page.page-standings .driver-name > span { color: var(--ink-muted) !important; }
+
+.preseason-page { background: radial-gradient(ellipse at 20% 0%, #40222b, var(--surface) 70%); }
+.season-kicker { color: var(--brand-red-light); }
+.season-notice { border-left-color: var(--brand-red); }
+.season-notice strong { color: var(--ink); }
+.preseason-page h1 span { color: #e96b71; }
+.preseason-page .season-kicker,
+.preseason-page .preseason-dates time { color: var(--brand-red-light); }
+.preseason-dates .is-next { outline-color: #a9505c; background: #3b2029; }
+.preseason-dates .event-state { color: #f2b9c1; }
+.preseason-page .season-notice { border-left-color: var(--brand-red); }
+.preseason-page .season-notice strong { color: var(--ink); }
+.stage-guide { border-top-color: var(--brand-red); background: #201c22; }
+.stage-scale strong,
+.stage-scale small,
+.score-table .score-total { color: var(--ink); }
+.stage-result h4 { color: var(--brand-red-light); }
+.preseason-race { background: #201c22; }
+.preseason-race summary::marker { color: var(--brand-red-light); }
+.preseason-page .season-truck-callout { border-left-color: var(--brand-gold); }
+
+/* Championship honors retain their gold treatment on the charcoal surfaces. */
+.championship-celebration {
+  background: radial-gradient(ellipse at 50% 0%, #51412544, transparent 65%), linear-gradient(120deg, #171617, #25211e 55%, #141315);
+  border-bottom-color: #d7b771;
+}
+.championship-celebration .season-kicker,
+.team-championship-banner .season-kicker,
+.champion-card .champion-crown,
+.championship-celebration #champions-title span { color: var(--brand-gold); }
+.champion-card { background: #1c1918; border-color: #a78950; }
+.champion-card-copy { background: linear-gradient(110deg, #2e2820, #201d1c); border-top-color: #d7b771; }
+.champion-card .champion-stamp { background: var(--brand-gold); color: #17130a; }
+.team-championship-banner { background: linear-gradient(115deg, #342d1c, #25211e 62%, #1b191a); }
+.page-history .trophy-card,
+.page-history .bracket-final { background: linear-gradient(135deg, #30281c, #201d1e); border-color: #a78950; }
+.page-history .trophy-card :is(.trophy-label, .trophy-points),
+.page-history .bracket-final small,
+.page-history .bracket-final .trophy-mark { color: var(--brand-gold); }
