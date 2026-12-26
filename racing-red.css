@@ -213,3 +213,21 @@ body.heritage-page.page-iracing {
 .page-history .trophy-card :is(.trophy-label, .trophy-points),
 .page-history .bracket-final small,
 .page-history .bracket-final .trophy-mark { color: var(--brand-gold); }
+
+/* Give the official wordmark more presence without crowding navigation. */
+.heritage-page .h-brand { width:230px; justify-content:center; }
+.heritage-page .h-brand img { width:260px; max-width:none; height:94px; flex-shrink:0; }
+@media(min-width:1101px) and (max-width:1380px) {
+  .heritage-page .h-brand { width:190px; }
+  .heritage-page .h-brand img { width:222px; height:92px; }
+}
+@media(max-width:700px) {
+  .heritage-page .h-brand { width:180px; }
+  .heritage-page .h-brand img { width:210px; height:88px; }
+  .heritage-page .h-menu-toggle { min-height:44px; }
+}
+@media(max-width:359px) {
+  .heritage-page .h-brand { width:154px; }
+  .heritage-page .h-brand img { width:186px; }
+  .heritage-page .h-header-inner { gap:8px; }
+}

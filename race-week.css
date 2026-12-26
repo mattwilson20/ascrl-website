@@ -1,0 +1,110 @@
+/* Race week: editorial hierarchy, readable timing and compact mobile results. */
+.heritage-page [hidden] { display:none !important; }
+.heritage-home .now-hero-grid { grid-template-columns:.9fr 1.1fr; gap:50px; padding-top:42px; padding-bottom:46px; }
+.heritage-home .now-intro h1 { font-size:clamp(66px,7.2vw,104px); }
+.heritage-home .now-copy { max-width:430px; font-size:16px; }
+.heritage-home .now-next { border-color:#72505a; box-shadow:0 20px 60px #0004; }
+.spotlight-visual { position:relative; background:#19171b; }
+.heritage-home .now-race-photo { height:208px; object-position:center 52%; filter:none; }
+.venue-credit { font:400 9px/1.5 var(--ui); margin:0; padding:7px 12px; color:#d5cbd0; background:#19171b; }
+.venue-credit a { color:inherit; text-decoration:underline; text-underline-offset:2px; }
+.heritage-home .now-next-copy { padding:23px 28px 26px; border-top:3px solid #b82025; }
+.now-next-copy .now-kicker { margin:0 0 12px; }
+.spotlight-series { display:inline-block; padding:5px 9px; margin:0; background:#75212c; color:#fff; font:800 11px/1.4 var(--ui); letter-spacing:1px; text-transform:uppercase; }
+.heritage-home .now-next h2 { font-size:clamp(44px,4.4vw,65px); margin:12px 0 8px; }
+.heritage-home #next-meta { margin:0 0 18px; font-size:16px; }
+.spotlight-times { display:grid; grid-template-columns:1fr 1fr; border-top:1px solid #57434c; border-bottom:1px solid #57434c; padding:14px 0; gap:20px; }
+.spotlight-times span { display:block; color:#d4c3ca; font:700 9px/1.5 var(--ui); letter-spacing:1.2px; margin-bottom:3px; }
+.spotlight-times time { font:800 30px/1.1 var(--head); color:#fff; }
+.spotlight-times small { font:600 12px/1.3 var(--ui); color:#f1d5dd; }
+.countdown { display:flex; gap:30px; margin:16px 0 7px; }
+.countdown strong { display:block; font:800 35px/1 var(--head); font-variant-numeric:tabular-nums; color:#fff; }
+.countdown span { display:block; margin-top:5px; font:700 9px var(--ui); letter-spacing:1px; color:#d4c3ca; }
+.countdown-label { font:700 9px/1.6 var(--ui); letter-spacing:1px; color:#f2b9c1; margin:9px 0 0; }
+.heritage-home .now-next-detail { font-size:11px; margin:12px 0; }
+.now-next .season-link { display:inline-flex; align-items:center; min-height:44px; }
+.heritage-home .now-status-grid>div { padding-top:18px; padding-bottom:18px; }
+.heritage-home .now-status strong { font-size:38px; }
+.heritage-home #results .sec-head { margin-bottom:26px; }
+.heritage-home #results-grid { display:block; }
+.race-recap { border:1px solid #d6c8c4; background:#fffaf6; color:#282124; }
+.recap-header { display:flex; justify-content:space-between; gap:24px; align-items:center; padding:24px 28px; border-top:4px solid #b82025; border-bottom:1px solid #ddcfca; }
+.recap-eyebrow { font:800 10px var(--ui); letter-spacing:1.8px; color:#96202c; }
+.recap-header h3 { font:900 48px/.98 var(--head); text-transform:uppercase; margin:7px 0 0; }
+.recap-header p { font:500 12px/1.7 var(--ui); margin:0; color:#63535a; }
+.recap-podium { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); padding:0; margin:0; list-style:none; }
+.podium-driver { min-width:0; position:relative; border-right:1px solid #ddcfca; background:#faf2ec; }
+.podium-driver:last-child { border:0; }
+.podium-place { position:absolute; top:14px; left:14px; z-index:1; background:#2c2026; color:#fff; padding:6px 11px; font:800 24px/1 var(--head); }
+.podium-driver:first-child .podium-place { background:#b82025; }
+.podium-portrait { display:block; aspect-ratio:1.65; overflow:hidden; background:#282124; }
+.podium-portrait img { width:100%; height:100%; object-fit:cover; object-position:center 25%; display:block; }
+.podium-copy { padding:20px 24px 24px; }
+.podium-label { display:block; color:#8c2130; font:800 9px/1.5 var(--ui); letter-spacing:1.5px; }
+.podium-name { display:block; color:#282124; font:800 26px/1.1 var(--head); overflow-wrap:anywhere; margin:7px 0 10px; min-height:44px; }
+.podium-copy small { display:block; font:700 10px/1.5 var(--ui); color:#63535a; }
+.recap-stages { display:grid; grid-template-columns:1fr 1fr; border-top:1px solid #ddcfca; border-bottom:1px solid #ddcfca; background:#f0e6e0; }
+.recap-stages>div { padding:20px 28px; min-width:0; }
+.recap-stages>div+div { border-left:1px solid #d2c1bc; }
+.recap-stages span { display:block; font:800 10px var(--ui); letter-spacing:1.1px; color:#8c2130; }
+.recap-stages a,.recap-stages strong { display:block; color:#282124; font:800 24px/1.2 var(--head); margin-top:7px; overflow-wrap:anywhere; }
+.recap-stages small { font:500 11px/1.7 var(--ui); color:#63535a; }
+.recap-footer { display:flex; justify-content:space-between; gap:25px; padding:20px 28px; align-items:center; }
+.recap-footer p { font:400 11px/1.6 var(--ui); color:#63535a; margin:0; }
+.recap-footer .btn { flex-shrink:0; min-height:46px; }
+.recent-races { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:20px; }
+.recent-races a { min-width:0; border:1px solid #d5c5c0; padding:20px 24px; background:#eee3dd; }
+.recent-races small,.recent-races span { display:block; font:600 11px/1.7 var(--ui); color:#63535a; }
+.recent-races strong { display:block; font:800 28px/1.2 var(--head); color:#30242a; margin:5px 0; }
+.recent-races span { overflow-wrap:anywhere; }
+.event-series { display:block; font:800 10px var(--ui); letter-spacing:1px; color:#f2b9c1; margin-bottom:16px; }
+.now-events { grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); }
+.rank-change { display:inline-flex; align-items:center; justify-content:center; min-width:30px; font:700 12px var(--ui,'Inter',sans-serif); color:#d4c3ca; white-space:nowrap; }
+.rank-change.up { color:#8be0b2; }.rank-change.down { color:#ffb5ba; }
+.comparison-note { margin:0; padding:15px 20px; font:400 11px/1.8 var(--ui,'Inter',sans-serif); color:#d4c3ca; border-top:1px solid #54424b; }
+.heritage-home .points td.gap { font:700 12px var(--ui); color:#e0d5d9; }
+.heritage-home .points td.movement { text-align:center; }
+.heritage-home .points td.driver { overflow-wrap:anywhere; }
+.preseason-race { scroll-margin-top:24px; }
+.preseason-race:target { outline:2px solid #da727b; outline-offset:3px; }
+.page-preseason .comparison-note { padding-left:0; border:0; }
+@media (max-width:1100px) {
+  .heritage-home .now-hero-grid { gap:28px; }.heritage-home .now-intro h1 { font-size:70px; }
+  .podium-copy { padding:18px; }.podium-name { font-size:24px; }
+}
+@media (max-width:760px) {
+  .heritage-home .now-hero-grid { grid-template-columns:1fr; padding-top:25px; padding-bottom:30px; gap:23px; }
+  .heritage-home .now-intro h1 { font-size:clamp(52px,12.5vw,76px); margin:15px 0; }
+  .heritage-home .now-intro .now-kicker { font-size:9px; margin:0; }
+  .heritage-home .now-lead { font-size:15px; margin-bottom:0; }
+  .heritage-home .now-copy,.heritage-home .now-small { display:none; }
+  .heritage-home .now-actions { margin-top:18px; gap:8px; }.heritage-home .now-actions .btn { font-size:10px; padding:12px 14px; min-height:44px; }
+  .heritage-home .now-race-photo { height:168px; }
+  .heritage-home .now-next-copy { padding:20px; }.heritage-home .now-next h2 { font-size:48px; }
+  .heritage-home #next-meta { font-size:14px; margin-bottom:15px; }
+  .heritage-home .section { padding-top:38px; padding-bottom:38px; }
+  .heritage-home #results .sec-head h2 { font-size:clamp(39px,10.5vw,62px); }
+  .recap-header { padding:20px; display:block; }.recap-header h3 { font-size:40px; }.recap-header p { margin-top:10px; font-size:11px; }
+  .recap-podium { grid-template-columns:1fr; }
+  .podium-driver { display:grid; grid-template-columns:90px minmax(0,1fr); border:0; border-bottom:1px solid #ddcfca; min-height:115px; }
+  .podium-portrait { aspect-ratio:auto; height:100%; }.podium-portrait img { object-position:center 20%; }
+  .podium-place { top:6px; left:6px; font-size:18px; padding:4px 7px; }
+  .podium-copy { padding:15px; align-self:center; }.podium-name { font-size:24px; margin:6px 0; min-height:0; }
+  .recap-stages { grid-template-columns:1fr; }.recap-stages>div { padding:17px 20px; }
+  .recap-stages>div+div { border:0; border-top:1px solid #d2c1bc; }
+  .recap-stages a { font-size:23px; }
+  .recap-footer { padding:20px; display:block; }.recap-footer .btn { display:flex; margin-top:15px; text-align:center; justify-content:center; font-size:10px; padding:13px 12px; }
+  .recent-races { grid-template-columns:1fr; gap:10px; }.recent-races a { padding:16px 20px; }
+  .now-events { grid-template-columns:1fr; }.now-event { display:grid; grid-template-columns:1fr auto; gap:7px 15px; }
+  .now-event time { grid-column:1/-1; }.now-event strong { margin:0; }.now-event small { align-self:end; }.event-series { grid-column:1; margin:0; }
+  .heritage-home .points { min-width:0; width:100%; table-layout:fixed; }
+  .heritage-home .points th,.heritage-home .points td { padding:15px 6px; }
+  .heritage-home .points th { font-size:8px; letter-spacing:0; }
+  .heritage-home .points th:first-child { width:11%; }.heritage-home .points th:nth-child(2) { width:43%; }
+  .heritage-home .points th:nth-child(3) { width:14%; }.heritage-home .points th:nth-child(4) { width:16%; }.heritage-home .points th:last-child { width:16%; }
+  .heritage-home .points td.driver { font-size:16px; }.heritage-home .points td.place { font-size:18px; }.heritage-home .points td.score { font-size:20px; }
+  .heritage-home .points td.gap,.rank-change { font-size:10px; }.comparison-note { padding:13px; font-size:10px; }
+  .heritage-home .table-bottom { gap:8px; padding:14px 12px; }.heritage-home .table-bottom span { font-size:9px; }
+  .now-steps>a { min-height:44px; }
+}
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto !important; } }

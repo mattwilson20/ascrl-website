@@ -37,7 +37,7 @@ window.ASCRL_DATA = {
 // Small status marker also refreshes a page left open when a deployment finishes.
 (async()=>{
   const note=document.createElement('p');note.className='season-notice';note.setAttribute('role','status');note.style.cssText='max-width:1200px;margin:12px auto;padding:10px 18px;font-size:.85rem';
-  const footer=document.querySelector('footer');if(footer)footer.before(note);
+  const footer=document.querySelector('.h-footer');if(footer)footer.before(note);
   let seen=null;
   async function check(){
     if(document.hidden)return;

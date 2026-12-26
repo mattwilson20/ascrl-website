@@ -3,6 +3,7 @@
   const target = document.getElementById('preseason-results');
   const board = document.getElementById('preseason-standings');
   if (!target || !board) return;
+  const P = window.ASCRL_PRESEASON;
 
   function element(tag, text, className) {
     const el = document.createElement(tag);
@@ -73,6 +74,7 @@
 
   function raceReport(event, label, open) {
     const detail = element('details', null, 'preseason-race');
+    detail.id = P.eventId(event);
     detail.open = open;
     detail.append(element('summary', label));
     const report = element('div', null, 'race-classification');
@@ -116,26 +118,30 @@
       time.append(element('small', dayOfWeek.format(date) + ' · ' + event.date.slice(0,4)));
       const item = element('li');
       const track = element('strong', event.track);
-      track.append(element('small', event.results.length ? 'RESULTS POSTED' : event===next ? 'NEXT RACE' : event.cancelled || /cancelled|canceled/i.test(event.status||'') ? 'CANCELLED' : event.date<today ? 'AWAITING RESULTS' : 'UPCOMING', 'event-state'));
+      track.append(element('small', P.series(event) + ' · ' + (P.cancelled(event) ? 'CANCELLED' : event.results.length ? 'RESULTS POSTED' : event===next ? 'NEXT RACE' : event.date<today ? 'AWAITING RESULTS' : 'UPCOMING'), 'event-state'));
       if(event===next)item.classList.add('is-next');
       item.append(time, track);
       schedule.append(item);
-      if (event.results.length) complete.push({event, label: event.track + ' · ' + fullDate.format(date)});
+      if (event.results.length && !P.cancelled(event)) complete.push({event, label: event.track + ' · ' + P.series(event) + ' · ' + fullDate.format(date)});
     }
     const reports = complete.reverse().map(({event, label}, index) => raceReport(event, label, index === 0));
     const boardBody = document.createDocumentFragment();
     boardBody.append(element('h2', 'Combined preseason standings'), paragraph('All twelve races count toward one championship. The points total includes earned stage points and any league deductions.'));
     if (data.standings.length) {
       const showStages = data.standings.some(row => Number.isInteger(row.stage_points));
-      const headers = ['Rank','Driver','Starts','Wins'];
+      const headers = ['Rank','Driver','Change','Behind','Starts','Wins'];
       if (showStages) headers.push('Stage pts');
       headers.push('Total pts');
-      const rows = data.standings.map(row => {
-        const cells = [row.rank, driverCell(row), row.starts, row.wins];
+      const sorted = data.standings.slice().sort((a,b) => a.rank-b.rank);
+      const rows = sorted.map(row => {
+        const cells = [row.rank, driverCell(row), P.movementCell(row.driver), row===sorted[0] ? 'Leader' : P.gap(sorted[0],row), row.starts, row.wins];
         if (showStages) cells.push(row.stage_points ?? 0);
         return [...cells, row.points];
       });
       boardBody.append(standingsTable('Combined preseason championship standings', headers, rows));
+      const note = element('p','Loading position changes…','comparison-note');
+      boardBody.append(note);
+      P.applyMovement(data,board,note);
     } else boardBody.append(paragraph('Standings will appear after the first published race.'));
 
     if (events.length) document.querySelector('.preseason-dates')?.replaceChildren(schedule);
@@ -143,6 +149,15 @@
     target.replaceChildren(element('h2','Preseason race results'));
     target.append(paragraph(complete.length ? complete.length + ' of ' + events.length + ' races have published results. Open a race for the finishing order and both stages.'
       : 'The first race report will appear here after Chicagoland. Each report includes the race finish, Stage 1 and Stage 2.'), ...reports);
+    function openLinkedRace() {
+      const report = reports.find(report => '#' + report.id === location.hash);
+      if (report) {
+        for (const other of reports) other.open = other === report;
+        requestAnimationFrame(() => report.scrollIntoView({block:'start'}));
+      }
+    }
+    openLinkedRace();
+    window.addEventListener('hashchange',openLinkedRace);
   } catch (error) {
     board.replaceChildren(element('h2','Combined preseason standings'), paragraph('Standings are unavailable right now. Check back after the next published update.'));
     target.replaceChildren(element('h2','Preseason race results'), paragraph('Race results are not available right now. Check back after the next published update.'));

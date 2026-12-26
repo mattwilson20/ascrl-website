@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "season": "2026-2027 Preseason",
+  "source_commit": "3329c907585022fb5d42988a01c7b7a11b3b9dbe",
+  "completed": [
+    {
+      "date": "2026-11-17",
+      "track": "Chicagoland"
+    },
+    {
+      "date": "2026-11-19",
+      "track": "Las Vegas"
+    },
+    {
+      "date": "2026-12-01",
+      "track": "Daytona"
+    },
+    {
+      "date": "2026-12-03",
+      "track": "Richmond"
+    },
+    {
+      "date": "2026-12-08",
+      "track": "San Diego"
+    },
+    {
+      "date": "2026-12-10",
+      "track": "North Wilkesboro"
+    },
+    {
+      "date": "2026-12-15",
+      "track": "Atlanta"
+    },
+    {
+      "date": "2026-12-17",
+      "track": "Talladega"
+    }
+  ],
+  "standings": [
+    {
+      "driver": "HoosierTowelDaddyMFTZ",
+      "driver_id": "1470624281997344843",
+      "rank": 1
+    },
+    {
+      "driver": "Matt \"Mr. Rogers\" Wilson",
+      "driver_id": "196864998251692032",
+      "rank": 2
+    },
+    {
+      "driver": "#22 Kerk2206",
+      "driver_id": "1529498494308450377",
+      "rank": 3
+    },
+    {
+      "driver": "Paul “One Lap Towel” Bloom",
+      "driver_id": "1452703742704222455",
+      "rank": 4
+    },
+    {
+      "driver": "the_fireman199",
+      "driver_id": "1176703700887146518",
+      "rank": 5
+    },
+    {
+      "driver": "On-A-Mission618",
+      "driver_id": "1469123522726072412",
+      "rank": 6
+    },
+    {
+      "driver": "bigray-45",
+      "driver_id": "1394518662400053332",
+      "rank": 7
+    },
+    {
+      "driver": "#54 Zachtheripper3",
+      "driver_id": "932767074177138739",
+      "rank": 8
+    },
+    {
+      "driver": "dakotathomas1994",
+      "driver_id": "1308829427769016331",
+      "rank": 9
+    },
+    {
+      "driver": "Scott247_",
+      "driver_id": "619942441507618837",
+      "rank": 10
+    },
+    {
+      "driver": "Shartgun",
+      "driver_id": "712487213136609332",
+      "rank": 11
+    },
+    {
+      "driver": "A54BUICKBANDIT",
+      "driver_id": "1343100447703040000",
+      "rank": 12
+    },
+    {
+      "driver": "#16 KingG931",
+      "driver_id": "728364065096859718",
+      "rank": 13
+    },
+    {
+      "driver": "xxHambone",
+      "driver_id": "1276370402800566292",
+      "rank": 14
+    },
+    {
+      "driver": "superace33",
+      "driver_id": "755469616423108711",
+      "rank": 15
+    },
+    {
+      "driver": "BusterTC007",
+      "driver_id": "1436783718088966145",
+      "rank": 16
+    },
+    {
+      "driver": "#21 lnfvmous_-",
+      "driver_id": "774425608293318666",
+      "rank": 17
+    },
+    {
+      "driver": "Ken Myers",
+      "driver_id": "311563798752264195",
+      "rank": 18
+    },
+    {
+      "driver": "ThirstTrapTowel",
+      "driver_id": null,
+      "rank": 19
+    },
+    {
+      "driver": "#34 phoenixlobbyfart",
+      "driver_id": "1580043708110213155",
+      "rank": 20
+    },
+    {
+      "driver": "tophert422",
+      "driver_id": "877174730854113320",
+      "rank": 21
+    },
+    {
+      "driver": "#60 chaseingpucks",
+      "driver_id": "625704850868535326",
+      "rank": 22
+    },
+    {
+      "driver": "singular-nachos4",
+      "driver_id": null,
+      "rank": 23
+    },
+    {
+      "driver": "eRA_GarytheSnail",
+      "driver_id": "266428097103003648",
+      "rank": 24
+    },
+    {
+      "driver": "#73 bschiltzjr",
+      "driver_id": "503732466360778782",
+      "rank": 25
+    },
+    {
+      "driver": "RA_J_Set_",
+      "driver_id": "334128826802110465",
+      "rank": 26
+    },
+    {
+      "driver": "You’reATowel",
+      "driver_id": "646148654465548290",
+      "rank": 27
+    },
+    {
+      "driver": "#7 Artclark1990s",
+      "driver_id": "1351322403845968032",
+      "rank": 28
+    },
+    {
+      "driver": "nitro4242",
+      "driver_id": "682758052948213859",
+      "rank": 29
+    },
+    {
+      "driver": "ThePlugRyan",
+      "driver_id": "638473796176707636",
+      "rank": 30
+    },
+    {
+      "driver": "TheReaperRhino",
+      "driver_id": "223913114851213312",
+      "rank": 31
+    },
+    {
+      "driver": "Trever \"Phillips\" Yates #71",
+      "driver_id": null,
+      "rank": 32
+    },
+    {
+      "driver": "Lostcozov",
+      "driver_id": "1432485477834817607",
+      "rank": 33
+    }
+  ]
+}
