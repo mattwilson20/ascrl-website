@@ -2,12 +2,12 @@
   "files": {
     "ASCRL_Results_2026.json": "ac085883cecb6cbf6bd9a5b3743f6b10c316b0a0d7621a2a6cb27f0d6663fe73",
     "bot-seasons.json": "18def9c79dbf47cbdceafd89bfc6c6d5455c3c375cfbc331572f3ec3baa9ed00",
-    "drivers.json": "ab1707fe9b1f108cef3d41163b8311b12d537a622b5ce588e65fa3b93d8c3ac7",
-    "power-rankings.json": "5ca9379f27496ec7cb2618a719726ed7958607ecdd5f862449ed8b07f1593486",
+    "drivers.json": "cc6736f084eb4461a651763d528144f6fe7fb2223c50bc8dd23163a197080f5e",
+    "power-rankings.json": "78076ad2d7e13a2cd0c29af36837e9558227f677dc750488052db66bfbcf0521",
     "preseason.json": "0cc73a12224d32d422bd3ce94ec11da2b7ab4707a7a4e12f0918d8b1b8913bd5"
   },
   "schema_version": 1,
   "source": "ASCRL Discord bot",
-  "source_hash": "e7142c7445ab64a95a866d3ed46f15894c429b6d9269751c7fa98ac679329bc3",
-  "updated_at": "2026-12-28T15:30:58.914215+00:00"
+  "source_hash": "928305ce9e93062095606337cb531f8886d43601b103d6c1f13f3d8510fc5819",
+  "updated_at": "2026-12-29T19:33:28.846135+00:00"
 }
