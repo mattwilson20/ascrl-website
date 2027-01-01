@@ -7235,68 +7235,6 @@
     "badges": [],
     "display_name": "Ant_Was_He",
     "series": {
-      "Cup": {
-        "career_stats": {
-          "avg": 18.0,
-          "penalty_total": 0,
-          "points": 323,
-          "poles": 0,
-          "starts": 17,
-          "top10": 3,
-          "top5": 2,
-          "wins": 0
-        },
-        "current_stats": {
-          "avg": 22.57,
-          "penalty_total": 0,
-          "points": 101,
-          "poles": 0,
-          "starts": 7,
-          "top10": 0,
-          "top5": 0,
-          "wins": 0
-        },
-        "history": [
-          {
-            "season": "2025-26",
-            "stats": {
-              "avg": 14.8,
-              "penalty_total": 0,
-              "points": 222,
-              "poles": 0,
-              "starts": 10,
-              "top10": 3,
-              "top5": 2,
-              "wins": 0
-            }
-          }
-        ],
-        "manufacturer": "N/A",
-        "number": "67",
-        "season_stats": {
-          "2025-26": {
-            "avg": 14.8,
-            "penalty_total": 0,
-            "points": 222,
-            "poles": 0,
-            "starts": 10,
-            "top10": 3,
-            "top5": 2,
-            "wins": 0
-          },
-          "2026": {
-            "avg": 22.57,
-            "penalty_total": 0,
-            "points": 101,
-            "poles": 0,
-            "starts": 7,
-            "top10": 0,
-            "top5": 0,
-            "wins": 0
-          }
-        },
-        "team": "Independent"
-      },
       "Menards": {
         "career_stats": {
           "avg": 14.86,
